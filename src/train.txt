@@ -1,0 +1,5 @@
+!python submission_fast.py \
+  --data-dir /kaggle/input/cafa-6-protein-function-prediction \
+  --output-path submission.tsv \
+  --sample-fraction 0.5
+(Thêm file này sau cell .py, có thể bỏ sample nếu muốn chạy lâu :))
